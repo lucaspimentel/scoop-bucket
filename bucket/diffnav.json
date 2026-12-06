@@ -1,12 +1,12 @@
 {
-    "version": "0.13.1",
+    "version": "0.14.0",
     "description": "A git diff pager based on delta but with a file tree, à la GitHub.",
     "homepage": "https://github.com/dlvhdr/diffnav",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_x86_64.zip",
-            "hash": "96dbddae953871e6503d36170178f730dfe4532d60aa3aa24a21fe38489b0b14"
+            "url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip",
+            "hash": "4ff73926de387da9726962f540cf19f3008e9201230e9094972993fb567afe92"
         }
     },
     "bin": "diffnav.exe",
